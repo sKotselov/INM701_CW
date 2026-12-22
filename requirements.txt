@@ -1,0 +1,6 @@
+pandas = 2.2.3
+numpy
+matplotlib==3.11.2
+scikit-learn==1.9.1
+
+
